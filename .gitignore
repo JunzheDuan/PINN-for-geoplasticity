@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Generated PINN outputs
+record/
+data_for_post_process
+Energy_hist.xlsx
+*.weights.h5
+*.tfr
+
+# Generated figures and logs
+figures/
+*.log
+

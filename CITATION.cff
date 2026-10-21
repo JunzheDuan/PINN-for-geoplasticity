@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "PINN for nonlocal geomaterial elastoplasticity"
+type: software
+authors:
+  - family-names: Duan
+    given-names: Junzhe
+  - family-names: Zhang
+    given-names: Chengguo
+  - family-names: Canbulat
+    given-names: Ismet
+  - family-names: Arns
+    given-names: Christoph
+version: 1.1.0
+date-released: 2026-10-21
+license: BSD-3-Clause
+repository-code: "https://github.com/JunzheDuan/PINN-for-geoplasticity"
